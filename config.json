@@ -1,0 +1,168 @@
+{
+  "instances": {
+    "hermes": {
+      "driver": "customAcp",
+      "displayName": "Hermes",
+      "config": {
+        "cli": "/home/parth/.local/bin/hermes acp",
+        "versionCommand": "/home/parth/.local/bin/hermes acp --version"
+      }
+    },
+    "hermes-analytics": {
+      "driver": "customAcp",
+      "displayName": "Hermes Analytics",
+      "config": {
+        "cli": "/home/parth/.local/bin/hermes --profile analytics acp",
+        "versionCommand": "/home/parth/.local/bin/hermes --profile analytics acp --version"
+      }
+    },
+    "hermes-assistant": {
+      "driver": "customAcp",
+      "displayName": "Hermes Assistant",
+      "config": {
+        "cli": "/home/parth/.local/bin/hermes --profile assistant acp",
+        "versionCommand": "/home/parth/.local/bin/hermes --profile assistant acp --version"
+      }
+    },
+    "hermes-chuck": {
+      "driver": "customAcp",
+      "displayName": "Hermes Chuck",
+      "config": {
+        "cli": "/home/parth/.local/bin/hermes --profile chuck acp",
+        "versionCommand": "/home/parth/.local/bin/hermes --profile chuck acp --version"
+      }
+    },
+    "hermes-concierge": {
+      "driver": "customAcp",
+      "displayName": "Hermes Concierge",
+      "config": {
+        "cli": "/home/parth/.local/bin/hermes --profile concierge acp",
+        "versionCommand": "/home/parth/.local/bin/hermes --profile concierge acp --version"
+      }
+    },
+    "hermes-copywriter": {
+      "driver": "customAcp",
+      "displayName": "Hermes Copywriter",
+      "config": {
+        "cli": "/home/parth/.local/bin/hermes --profile copywriter acp",
+        "versionCommand": "/home/parth/.local/bin/hermes --profile copywriter acp --version"
+      }
+    },
+    "hermes-curator": {
+      "driver": "customAcp",
+      "displayName": "Hermes Curator",
+      "config": {
+        "cli": "/home/parth/.local/bin/hermes --profile curator acp",
+        "versionCommand": "/home/parth/.local/bin/hermes --profile curator acp --version"
+      }
+    },
+    "hermes-deck-builder": {
+      "driver": "customAcp",
+      "displayName": "Hermes Deck Builder",
+      "config": {
+        "cli": "/home/parth/.local/bin/hermes --profile deck-builder acp",
+        "versionCommand": "/home/parth/.local/bin/hermes --profile deck-builder acp --version"
+      }
+    },
+    "hermes-designer": {
+      "driver": "customAcp",
+      "displayName": "Hermes Designer",
+      "config": {
+        "cli": "/home/parth/.local/bin/hermes --profile designer acp",
+        "versionCommand": "/home/parth/.local/bin/hermes --profile designer acp --version"
+      }
+    },
+    "hermes-developer": {
+      "driver": "customAcp",
+      "displayName": "Hermes Developer",
+      "config": {
+        "cli": "/home/parth/.local/bin/hermes --profile developer acp",
+        "versionCommand": "/home/parth/.local/bin/hermes --profile developer acp --version"
+      }
+    },
+    "hermes-finance": {
+      "driver": "customAcp",
+      "displayName": "Hermes Finance",
+      "config": {
+        "cli": "/home/parth/.local/bin/hermes --profile finance acp",
+        "versionCommand": "/home/parth/.local/bin/hermes --profile finance acp --version"
+      }
+    },
+    "hermes-forge": {
+      "driver": "customAcp",
+      "displayName": "Hermes Forge",
+      "config": {
+        "cli": "/home/parth/.local/bin/hermes --profile forge acp",
+        "versionCommand": "/home/parth/.local/bin/hermes --profile forge acp --version"
+      }
+    },
+    "hermes-job-hunter": {
+      "driver": "customAcp",
+      "displayName": "Hermes Job Hunter",
+      "config": {
+        "cli": "/home/parth/.local/bin/hermes --profile job-hunter acp",
+        "versionCommand": "/home/parth/.local/bin/hermes --profile job-hunter acp --version"
+      }
+    },
+    "hermes-outlier-scout": {
+      "driver": "customAcp",
+      "displayName": "Hermes Outlier Scout",
+      "config": {
+        "cli": "/home/parth/.local/bin/hermes --profile outlier-scout acp",
+        "versionCommand": "/home/parth/.local/bin/hermes --profile outlier-scout acp --version"
+      }
+    },
+    "hermes-radar": {
+      "driver": "customAcp",
+      "displayName": "Hermes Radar",
+      "config": {
+        "cli": "/home/parth/.local/bin/hermes --profile radar acp",
+        "versionCommand": "/home/parth/.local/bin/hermes --profile radar acp --version"
+      }
+    },
+    "hermes-researcher": {
+      "driver": "customAcp",
+      "displayName": "Hermes Researcher",
+      "config": {
+        "cli": "/home/parth/.local/bin/hermes --profile researcher acp",
+        "versionCommand": "/home/parth/.local/bin/hermes --profile researcher acp --version"
+      }
+    },
+    "hermes-social": {
+      "driver": "customAcp",
+      "displayName": "Hermes Social",
+      "config": {
+        "cli": "/home/parth/.local/bin/hermes --profile social acp",
+        "versionCommand": "/home/parth/.local/bin/hermes --profile social acp --version"
+      }
+    },
+    "hermes-video-editor": {
+      "driver": "customAcp",
+      "displayName": "Hermes Video Editor",
+      "config": {
+        "cli": "/home/parth/.local/bin/hermes --profile video-editor acp",
+        "versionCommand": "/home/parth/.local/bin/hermes --profile video-editor acp --version"
+      }
+    },
+    "hermes-website-auditor": {
+      "driver": "customAcp",
+      "displayName": "Hermes Website Auditor",
+      "config": {
+        "cli": "/home/parth/.local/bin/hermes --profile website-auditor acp",
+        "versionCommand": "/home/parth/.local/bin/hermes --profile website-auditor acp --version"
+      }
+    }
+  },
+  "privacy": {
+    "usageData": true
+  },
+  "onboarding": {
+    "completedAt": "2026-12-07T09:44:00.897Z",
+    "version": 1,
+    "hintsSeen": [
+      "met-chief-v1",
+      "announcements-read-1796636728675",
+      "grok-move-2026-11"
+    ]
+  }
+}

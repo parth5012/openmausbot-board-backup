@@ -1,0 +1,46 @@
+{
+  "version": 2,
+  "sections": {
+    "team:c0576fc2-e53a-47e4-874f-6581151ae408": [
+      {
+        "id": "bac80017-1428-462e-a841-54d1fdbc18fd",
+        "kind": "decision",
+        "name": "Hermes profile credentials are per-profile",
+        "detail": "A Hermes profile loads only its own ~/.hermes/profiles/<name>/.env — it never inherits credentials from the global ~/.hermes/.env. On 2026-12-07 MausBot mirrored SLACK_BOT_TOKEN from the global .env into profiles/curator/.env (backup: profiles/curator/.env.bak-pre-slack) so curator can run `hermes --profile curator send --to slack:<channel>`. SLACK_APP_TOKEN is only needed to receive; sending needs the bot token alone. When any fleet bot reports \"Platform 'X' is not configured\", add that key to its own .env rather than the global one.",
+        "aliases": [
+          "SLACK_BOT_TOKEN",
+          "profile env",
+          "curator slack",
+          "platform not configured"
+        ],
+        "key": "decision:hermes profile credentials are per-profile",
+        "status": "accepted",
+        "source": {
+          "botId": "895a5295-187b-4f80-b9ad-16004dc34101",
+          "botName": "MausBot",
+          "threadId": "3dbb3ed2-8d4f-4301-9e71-6a58284654f8",
+          "at": 1796636576230
+        },
+        "updatedAt": 1796636576246,
+        "replaces": []
+      },
+      {
+        "id": "2bab3d65-5836-49ec-8e48-4bd676f59c1a",
+        "kind": "decision",
+        "name": "Shared /tmp report paths collide between tasks",
+        "detail": "Do not use the shared path /tmp/opencode/last-report.md (or any fixed /tmp filename) for task output — every bot and task writes there and overwrites each other. On 2026-12-07 a nightly memory wiki digest was posted to Slack from that file after the Freelance task had overwritten it with a freelance report. Write reports to the conversation's own working folder, or a per-task name like /tmp/<task>-<date>.md, and read the first lines back before sending anywhere.",
+        "aliases": [],
+        "key": "decision:shared /tmp report paths collide between tasks",
+        "status": "accepted",
+        "source": {
+          "botId": "895a5295-187b-4f80-b9ad-16004dc34101",
+          "botName": "MausBot",
+          "threadId": "3dbb3ed2-8d4f-4301-9e71-6a58284654f8",
+          "at": 1796636705989
+        },
+        "updatedAt": 1796636705997,
+        "replaces": []
+      }
+    ]
+  }
+}
